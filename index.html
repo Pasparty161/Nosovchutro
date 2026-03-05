@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>С 8 Марта!</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>💐 С 8 Марта! 💐</h1>
+    <p>Спасибо за заботу, любовь и поддержку</p>
+</header>
+
+<section class="gallery">
+    <img src="Flowers.png">
+</section>
+
+<section class="cards">
+    <div class="card">
+        <h3>Мама</h3>
+        <p>Ты всегда рядом ❤️</p>
+    </div>
+
+    <div class="card">
+        <h3>Сестра</h3>
+        <p>Ты мой лучший друг 🌸</p>
+    </div>
+</section>
+
+<button class="surprise-btn">Открыть сюрприз</button>
+
+<div class="surprise">
+    🌷 Ты самая лучшая! 🌷
+</div>
+
+<script>
+    const btn = document.querySelector('.surprise-btn');
+    const surprise = document.querySelector('.surprise');
+    
+    btn.addEventListener('click', function() {
+        surprise.classList.toggle('show');
+        
+        // Если хотите, чтобы сюрприз появлялся и исчезал по клику
+        if (surprise.style.display === 'block') {
+            surprise.style.display = 'none';
+        } else {
+            surprise.style.display = 'block';
+            
+            // Автоматически скрыть через 5 секунд
+            setTimeout(() => {
+                surprise.style.display = 'none';
+            }, 5000);
+        }
+    });
+</script>
+
+</body>
+</html>
